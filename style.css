@@ -1,0 +1,41 @@
+.juoda {
+    background-color:  black;
+    color: white;
+    padding: 50px 0px;
+    margin-top: 50px;
+}
+
+/* FULLSCREEN INTRO OVERLAY */
+#intro-overlay {
+  position: fixed;
+  inset: 0;
+  background: #050505; /* dark background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: overlayFade 3s ease forwards;
+}
+
+.intro-logo {
+  font-family: Arial, sans-serif;
+  font-size: 50px;
+  color: #ffffff;
+  opacity: 0;
+  animation: logoFade 3s ease forwards;
+}
+
+/* slow, soft fade-in and fade-out for text */
+@keyframes logoFade {
+  0% { opacity: 0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* overlay itself gently fades out */
+@keyframes overlayFade {
+  0% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}

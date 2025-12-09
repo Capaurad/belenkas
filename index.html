@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+<!-- INTRO OVERLAY (3s) -->
+<div id="intro-overlay">
+  <div class="intro-logo">logo</div>
+</div>
+
+<nav class="navbar">
+  <div class="container">
+    <a class="navbar-brand">Navbar</a>
+    <form class="d-flex" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+      <button class="btn btn-outline-success" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+<div class="container">
+    <div class="row">
+        <div class="col-xs-12 col-md-6 order-md-1 order-2 align-items-center d-flex">
+            <div class="flex-column">
+            <h1 class="animate__animated animate__fadeInUp animate__delay-1s"> Hello world</h1>
+            <p class="animate__animated animate__fadeInUp animate__delay-2s">
+                Input groups work, too. If your navbar is an entire form, or <br>mostly a form, you can use the element as the container and save some HTML.
+            </p>
+            <button class="btn btn-primary">mygtukas</button>
+        </div>
+        </div>
+        <div class="col-xs-12 col-md-6 order-md-2 order-1">
+            <img class="animate__animated animate__fadeInUp" src="https://media.istockphoto.com/id/1329831493/photo/long-country-road-in-the-forest.webp?a=1&s=612x612&w=0&k=20&c=L-ddFDYXnYdI_Y7gOT4N__eAT4b0Vy2dzu-878G0qFg=">
+        </div>
+    </div>
+</div>
+
+<div class="fluid-container juoda">
+    <div class="container">
+    <div class="row">
+        <div class="col-4">
+            <h1> Hello world</h1>
+            <p>
+                Input groups work, too. If your navbar is an entire form, or <br>mostly a form, you can use the element as the container and save some HTML.
+            </p>
+        </div>
+
+        <div class="col-4">
+            <h1> Hello world</h1>
+            <p>
+                Input groups work, too. If your navbar is an entire form, or <br>mostly a form, you can use the element as the container and save some HTML.
+            </p>
+        </div>
+
+        <div class="col-4">
+            <h1> Hello world</h1>
+            <p>
+                Input groups work, too. If your navbar is an entire form, or <br>mostly a form, you can use the element as the container and save some HTML.
+            </p>
+        </div>
+        
+
+</div>
+    </div>
+</div>
+
+<div class="fluid-container">
+    <div class="row">
+        <div class="col-3">
+            <img src="https://media.istockphoto.com/id/1329831493/photo/long-country-road-in-the-forest.webp?a=1&s=612x612&w=0&k=20&c=L-ddFDYXnYdI_Y7gOT4N__eAT4b0Vy2dzu-878G0qFg=">
+        </div>
+        <div class="col-3">
+            <img src="https://media.istockphoto.com/id/1329831493/photo/long-country-road-in-the-forest.webp?a=1&s=612x612&w=0&k=20&c=L-ddFDYXnYdI_Y7gOT4N__eAT4b0Vy2dzu-878G0qFg=">
+        </div><div class="col-3">
+            <img src="https://media.istockphoto.com/id/1329831493/photo/long-country-road-in-the-forest.webp?a=1&s=612x612&w=0&k=20&c=L-ddFDYXnYdI_Y7gOT4N__eAT4b0Vy2dzu-878G0qFg=">
+        </div><div class="col-3">
+            <img src="https://media.istockphoto.com/id/1329831493/photo/long-country-road-in-the-forest.webp?a=1&s=612x612&w=0&k=20&c=L-ddFDYXnYdI_Y7gOT4N__eAT4b0Vy2dzu-878G0qFg=">
+        </div>
+    </div>
+</div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script>
+      // hide intro overlay completely after 3 seconds
+      document.addEventListener('DOMContentLoaded', function () {
+        setTimeout(function () {
+          var overlay = document.getElementById('intro-overlay');
+          if (overlay) {
+            overlay.style.display = 'none';
+          }
+        }, 3000);
+      });
+    </script>
+</body>
+</html>
